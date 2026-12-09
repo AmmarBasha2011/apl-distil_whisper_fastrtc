@@ -1,20 +1,20 @@
 {
-  "name": "distil_whisper_fastrtc",
-  "package": "distil-whisper-fastrtc",
-  "version": "1.0.0",
-  "title": "مكتبة distil_whisper_fastrtc — مكتبة distil_whisper_fastrtc للغة APL للغة APL",
-  "description": "مكتبة distil_whisper_fastrtc للغة APL. كلمات عربية للغة APL تلف حزمة distil_whisper_fastrtc.",
-  "entry": "distil_whisper_fastrtc_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "distil-whisper-fastrtc"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "distil_whisper_fastrtc"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-distil_whisper_fastrtc"
+ "name": "distil_whisper_fastrtc",
+ "package": "distil-whisper-fastrtc",
+ "version": "1.0.0",
+ "title": "مكتبة distil_whisper_fastrtc للغة APL",
+ "description": "مكتبة distil_whisper_fastrtc للغة APL. كلمات عربية للغة APL تلف حزمة distil_whisper_fastrtc.",
+ "entry": "distil_whisper_fastrtc_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "distil-whisper-fastrtc"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "distil_whisper_fastrtc"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-distil_whisper_fastrtc"
 }
